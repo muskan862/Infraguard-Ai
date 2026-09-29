@@ -1,0 +1,12 @@
+services:
+  backend:
+    build:
+      context: ./backend
+      dockerfile: Dockerfile
+    container_name: infraguard-backend
+    ports:
+      - "8001:8000"
+    volumes:
+      - ./sample_iac:/app/sample_iac
+    env_file:
+      - .env

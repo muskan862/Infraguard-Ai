@@ -1,7 +1,49 @@
-venv/
-backend/venv/
+# Python
 __pycache__/
-*.pyc
+*.py[cod]
+*.pyo
+
+# Virtual environment
+venv/
+.venv/
+env/
+
+# Environment variables
 .env
+
+# IDE / Editor
 .vscode/
+.idea/
+
+# Operating system
+.DS_Store
+Thumbs.db
+
+# Logs
 *.log
+
+# Test / coverage
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Build files
+build/
+dist/
+*.egg-info/
+
+# Node / React
+node_modules/
+frontend/dist/
+
+# Generated reports
+reports/json/*
+reports/pdf/*
+
+# Temporary files
+*.tmp
+*.temp
+
+# Secrets
+*.pem
+*.key
