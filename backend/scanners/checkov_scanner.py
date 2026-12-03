@@ -1,14 +1,18 @@
-import subprocess
 
-CHECKOV_PATH = r"D:\Infraguard\backend\venv\Scripts\checkov.cmd"
+import subprocess
+import json
+import shutil
 
 
 def run_checkov(iac_path):
+    checkov_path = shutil.which("checkov")
+
+    if not checkov_path:
+        raise RuntimeError("Checkov is not installed or not available in PATH")
+
     result = subprocess.run(
         [
-            "cmd.exe",
-            "/c",
-            CHECKOV_PATH,
+            checkov_path,
             "-d",
             iac_path,
             "--output",

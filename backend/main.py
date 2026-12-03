@@ -19,7 +19,7 @@ def home():
 
 @app.get("/scan")
 def scan():
-    iac_path = Path("../sample_iac").resolve()
+    iac_path = Path("/app/sample_iac")
 
     try:
         result = run_checkov(str(iac_path))
